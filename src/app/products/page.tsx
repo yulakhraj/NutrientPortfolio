@@ -18,14 +18,14 @@ const products = [
     name: "Herbal Aloe Concentrate",
     description: "Soothe your stomach and support nutrient absorption with this refreshing aloe vera drink.",
     benefits: ["Supports healthy digestion", "Relieves occasional indigestion", "Zero calories & sugar-free"],
-    image: "https://images.unsplash.com/photo-1622597467836-f38240662c8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
   },
   {
     id: 3,
     name: "Protein Drink Mix (PDM)",
     description: "Boost your protein intake to help satisfy hunger, build muscle tissue, and maintain energy.",
     benefits: ["15g of soy protein per serving", "Mixes easily with water", "24 vitamins and minerals"],
-    image: "https://images.unsplash.com/photo-1590165482156-f564162e7188?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
   },
   {
     id: 4,
@@ -39,14 +39,14 @@ const products = [
     name: "Immunity Essentials",
     description: "Daily support for your immune system with EpiCor® and key micronutrients.",
     benefits: ["Supports immune health", "Formulated with zinc & vitamins C and D", "Once-daily supplement"],
-    image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
   },
   {
     id: 6,
     name: "Active Fiber Complex",
     description: "Excellent source of soluble and insoluble fiber that promotes regularity and minimizes bloating.",
     benefits: ["5g of balanced fiber", "Supports growth of friendly intestinal bacteria", "Can be added to shakes or water"],
-    image: "https://images.unsplash.com/photo-1607686524177-3e1176b63d7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
   },
   {
     id: 7,
@@ -60,7 +60,7 @@ const products = [
     name: "Multivitamin Complex",
     description: "A daily multivitamin that provides over 20 essential nutrients and antioxidants for everyday health.",
     benefits: ["Supports bone health", "Supports immune system", "Promotes healthy skin and hair"],
-    image: "https://images.unsplash.com/photo-1550572017-edb98bc3684a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
   },
 ];
 
