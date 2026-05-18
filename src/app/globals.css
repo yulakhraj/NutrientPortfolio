@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2D6A4F;
+  --color-secondary: #74C69D;
+  --color-accent: #D4A017;
+  
+  --color-bg-light: #F8FAF9;
+  --color-bg-dark: #0a0f0d;
+  
+  --color-text-dark: #1A1A2E;
+  --color-text-light: #FFFFFF;
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom base styles */
+@layer base {
+  :root {
+    --background: var(--color-bg-light);
+    --foreground: var(--color-text-dark);
+  }
+
+  .dark {
+    --background: var(--color-bg-dark);
+    --foreground: var(--color-text-light);
+  }
+
+  body {
+    @apply bg-[var(--background)] text-[var(--foreground)] antialiased transition-colors duration-300;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold;
+  }
+}
