@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Award, Target, Heart, CheckCircle2, ArrowRight } from "lucide-react";
+import profileImage from "@/asset/image1.png";
 
 export default function AboutPage() {
   return (
@@ -20,7 +21,7 @@ export default function AboutPage() {
               transition={{ duration: 0.5 }}
             >
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-gray-900 dark:text-white">
-                Meet <span className="text-[var(--color-primary)] dark:text-[var(--color-secondary)]">[Your Name]</span>
+                Meet <span className="text-[var(--color-primary)] dark:text-[var(--color-secondary)]">Sanjeev Kumar Suman</span>
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 font-medium mb-6">
                 Certified Nutrition Expert & Herbalife Wellness Consultant
@@ -45,7 +46,7 @@ export default function AboutPage() {
             >
               <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-3xl overflow-hidden shadow-2xl border-8 border-white dark:border-gray-800 transform rotate-3 hover:rotate-0 transition-transform duration-500">
                 <Image
-                  src="https://images.unsplash.com/photo-1594824436998-efa54f67b58c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  src={profileImage}
                   alt="Sanjeev Kumar Suman - Professional Photo"
                   fill
                   className="object-cover"

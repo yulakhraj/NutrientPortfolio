@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import profileImage from "@/asset/image1.png";
 
 export function AboutSnapshot() {
   return (
@@ -19,7 +20,7 @@ export function AboutSnapshot() {
           >
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-[var(--color-primary)] dark:border-[var(--color-secondary)] shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                src={profileImage}
                 alt="Sanjeev Kumar Suman - Nutrition Expert"
                 fill
                 className="object-cover"
